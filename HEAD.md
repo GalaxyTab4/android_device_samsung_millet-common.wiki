@@ -1,0 +1,1 @@
+https://github.com/GalaxyTab4/bliss_device_samsung_millet-common
