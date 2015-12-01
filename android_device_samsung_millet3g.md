@@ -1,1 +1,1 @@
-<# https://github.com/morisbartyno/android_device_samsung_millet3g>
+# <https://github.com/morisbartyno/android_device_samsung_millet3g>
